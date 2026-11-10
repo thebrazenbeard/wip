@@ -5,6 +5,8 @@ from pathlib import Path
 from tools.discovery_effect import operation_event_envelope
 
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parents[1]
 RECONCILED = (
     ROOT
